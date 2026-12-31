@@ -44,7 +44,7 @@ Rather than manually aggregating and formatting metrics, I used Claude Code to:
 - Aggregate satisfaction scores and surface qualitative themes from open-ended responses
 - Generate `generate_reports.py` (not included in this repo) — a Python script that reads the raw data and renders the full HTML report with all charts and metrics
 
-The result: a polished, stakeholder-ready data story produced from raw CSVs in a single session. The report is live at [`AI-Architect-Program-Report.html`](https://1beebe.github.io/ai-architect-program/AI-Architect-Program-Report.html). Its charts count registrations through February 13, 2026, when the total was 91.
+The result: a polished, stakeholder-ready data story produced from raw CSVs in a single session. The report is live at [`AI-Architect-Program-Report.html`](https://1beebe.github.io/ai-architect-program/AI-Architect-Program-Report.html). Its registration and engagement funnel charts cover the first 91 of the 144 registrants, through February 13, 2026.
 
 **This repo is itself a demonstration of the program's core thesis:** AI tools are most powerful when you understand how to direct them with intention.
 
