@@ -6,7 +6,7 @@
 
 ## What It Was
 
-The AI Architect Program was a community-run workshop series (December 2025–February 2026) designed to bridge the gap between AI curiosity and AI competence. Seven sessions, 91 registrants, and a participant base that spanned Fortune 500 companies, biotech, manufacturing, academia, and independent founders — all organic, all word-of-mouth.
+The AI Architect Program was a community-run workshop series (December 2025–February 2026) designed to bridge the gap between AI curiosity and AI competence. Seven sessions, 144 registrants, and a participant base that spanned Fortune 500 companies, biotech, manufacturing, academia, and independent founders — all organic, all word-of-mouth.
 
 Sessions were opt-in and structured based on content participants surfaced during the Orientation Session "Session 0": LLM fundamentals → prompt engineering → AI workflows → vibe coding → AI agents → multimodal AI → a final Show & Tell showcase where participants demoed what they built.
 
@@ -16,7 +16,7 @@ Sessions were opt-in and structured based on content participants surfaced durin
 
 | Metric | Result |
 |---|---|
-| Registrants | 91 (zero paid marketing) |
+| Registrants | 144 (zero paid marketing) |
 | Satisfaction rate | 96% |
 | Avg helpfulness rating | 4.47 / 5.0 |
 | Post-program overall rating | 4.8 / 5.0 |
@@ -42,9 +42,9 @@ Raw CSVs → structured insight, fast.
 Rather than manually aggregating and formatting metrics, I used Claude Code to:
 - Analyze attendance patterns and calculate retention rates across 7 sessions
 - Aggregate satisfaction scores and surface qualitative themes from open-ended responses
-- Generate `generate_reports.py` — a Python script that reads the raw data and renders the full HTML report with all charts and metrics
+- Generate `generate_reports.py` (not included in this repo) — a Python script that reads the raw data and renders the full HTML report with all charts and metrics
 
-The result: a polished, stakeholder-ready data story produced from raw CSVs in a single session. The report is live at [`AI-Architect-Program-Report.html`](https://1beebe.github.io/ai-architect-program/AI-Architect-Program-Report.html).
+The result: a polished, stakeholder-ready data story produced from raw CSVs in a single session. The report is live at [`AI-Architect-Program-Report.html`](https://1beebe.github.io/ai-architect-program/AI-Architect-Program-Report.html). Its charts count registrations through February 13, 2026, when the total was 91.
 
 **This repo is itself a demonstration of the program's core thesis:** AI tools are most powerful when you understand how to direct them with intention.
 
